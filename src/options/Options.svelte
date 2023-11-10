@@ -3,6 +3,7 @@
   import Banner, { Icon, Label } from "@smui/banner";
   import CircularProgress from "@smui/circular-progress";
   import IconButton from "@smui/icon-button";
+  import CondensedViewOption from "../condensedView/CondensedViewOption.svelte";
   import features, {
     getFeatureStorageValue,
     setFeatureStorageValue,
@@ -14,6 +15,7 @@
   import ExpandIcon from "./icons/ExpandIcon.svelte";
   import InfoIcon from "./icons/InfoIcon.svelte";
   import WarningIcon from "./icons/WarningIcon.svelte";
+  import InputImprovementsOption from "../inputImprovements/InputImprovementsOption.svelte";
 
   let storageValues: { [key: string]: any } | null = null;
   let openReason: OpenOptionsReason | null = null;
@@ -96,6 +98,8 @@
   <CircularProgress indeterminate />
 {:else}
   <Accordion multiple>
+    <CondensedViewOption {storageValues} />
+    <InputImprovementsOption {storageValues} />
     <RemoveNestedScrollbarsOption {storageValues} />
   </Accordion>
 {/if}

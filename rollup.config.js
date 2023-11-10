@@ -16,6 +16,13 @@ function getInputOutputFile(inputInfo) {
   );
 }
 
+function switchScssExtentionWithTs(inputInfo) {
+  return (
+    inputInfo.input.substring(0, inputInfo.input.length - ".scss".length) +
+    ".ts"
+  );
+}
+
 export function readAllFiles(folder, filter) {
   let files = [];
   const children = readdirSync(folder, { withFileTypes: true });
@@ -35,6 +42,18 @@ const outputDir = "dist";
 
 const inputs = [
   { input: "src/background.ts", outputDir: "" },
+  {
+    input: "src/condensedView/condensedView.scss",
+    outputDir: "condensedView/",
+  },
+  {
+    input: "src/inputImprovements/inputImprovements.scss",
+    outputDir: "inputImprovements/",
+  },
+  {
+    input: "src/inputImprovements/inputImprovements.ts",
+    outputDir: "inputImprovements/",
+  },
   { input: "src/options/options.ts", outputDir: "options/" },
   {
     input: "src/removeNestedScrollbars/removeNestedScrollbars.scss",
@@ -90,7 +109,11 @@ const lastRunPlugins = [
   del({
     hook: "writeBundle",
     targets: inputs
-      .filter((inputInfo) => inputInfo.input.endsWith(".scss"))
+      .filter(
+        (inputInfo) =>
+          inputInfo.input.endsWith(".scss") &&
+          !inputs.some((i) => i.input === switchScssExtentionWithTs(inputInfo))
+      )
       .map((inputInfo) => getInputOutputFile(inputInfo)),
   }),
 ];
@@ -102,7 +125,7 @@ export default inputs.map((inputInfo, index) => {
       outputStyle: "compressed",
     }),
     svelte({ preprocess: svelteConfig.preprocess }),
-    nodeResolve({browser: true}),
+    nodeResolve({ browser: true }),
     terser(),
     typescript(),
   ];

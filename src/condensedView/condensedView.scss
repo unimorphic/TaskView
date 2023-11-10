@@ -1,0 +1,36 @@
+.query-component .search-container .search-field-container .search-criteria-container {
+  display: flex;
+}
+body.adg3 {
+  .navigator-group {
+    padding-top: 10px;
+  }
+  .saved-search-selector {
+    padding-bottom: 0;
+    padding-top: 10px;
+  }
+}
+.details-layout .split-view .detail-panel .tools-container .issue-tools {
+  bottom: 0;
+  top: auto;
+}
+#issue-content #new-issue-body-container {
+  margin-top: 0;
+}
+body.with-individual-scrolling-enabled .results-panel .split-view .issue-container {
+  height: 100%;
+}
+form.navigator-search {
+  margin-top: 0;
+}
+div[data-component-selector="jira.issue-view.issue-details.full-size-mode-column"] {
+  padding-bottom: 15px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+div[data-component-selector="jira-issue-view-common-component-resize-handle"] {
+  width: 15px;
+}
+#page #page-body > #content {
+  padding-left: 15px;
+}
