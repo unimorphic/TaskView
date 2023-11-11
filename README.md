@@ -1,14 +1,40 @@
 # Jira View #
 
-Chrome browser extension which improves Jira views to make issue management easier
+Chrome browser extension which improves Jira Cloud (*.atlassian.net) views to make issue management easier
 
 
 ## Features ##
 
 All of the below features can be enabled/disabled via the extension's options page
 
+### Condensed View ###
+Moves page elements closer together to save space
+
+Before
+
+![condensedViewBefore.png](src/condensedView/images/before.png)
+
+After
+
+![condensedViewAfter.png](src/condensedView/images/after.png)
+
+### Input Improvements ###
+Input (text fields, buttons, etc.) improvements:
+  <ul>
+    <li>Log work time spent field auto completion</li>
+    <li>Workflow drop down mouse cursor pointer</li>
+  </ul>
+
+Before
+
+![inputImprovementsBefore.png](src/inputImprovements/images/before.png)
+
+After
+
+![inputImprovementsAfter.png](src/inputImprovements/images/after.png)
+
 ### Remove Nested Scrollbars ###
-Removes nested scroll bar on the issues view
+Removes nested scroll bar on the filters view
 
 Before
 

@@ -9,5 +9,9 @@
   {storageValues}
   title="Input Improvements"
 >
-  Small input (text fields, buttons, etc.) enhancements
+  Input (text fields, buttons, etc.) improvements:
+  <ul>
+    <li>Log work time spent field auto completion</li>
+    <li>Workflow drop down mouse cursor pointer</li>
+  </ul>
 </Option>
