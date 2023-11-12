@@ -113,13 +113,13 @@
     margin-bottom: 32px;
   }
   .info {
-    & > :global(svg) {
-      display: block;
-      margin-right: 5px;
-    }
     align-items: center;
     display: flex;
     font-size: 0.8em;
+  }
+  .info > :global(svg) {
+    display: block;
+    margin-right: 5px;
   }
   .toolbar {
     align-items: center;
