@@ -1,0 +1,52 @@
+:root {
+  @media (max-width: 1023.5px) {
+    --jira-view-idvl-col-size: 50%;
+  }
+  --jira-view-idvl-col-size: 33%;
+}
+#ak-main-content {
+  @media (max-width: 721px) {
+    --jira-view-idvl-col-size: 50%;
+  }
+  --jira-view-idvl-col-size: 33%;
+}
+div[data-testid="issue.views.issue-details.issue-layout.container-left"] {
+  & ~ div[data-testid="issue.views.issue-details.issue-layout.container-right"],
+  & ~ div[data-testid="flex-resizer.ui.handle.resizer"] {
+    display: none;
+  }
+}
+div[data-testid="issue.views.issue-details.issue-layout.container-left"]
+  div[data-testid="issue.views.issue-details.issue-layout.right-most-column"] {
+  padding: 0;
+}
+div[data-component-selector="jira-issue-view-layout-templates-pinned-fields-banner-with-grouping-pinned-field-highlight-wrapper"] {
+  & > * {
+    &:has(> :last-child:nth-child(2)) {
+      & > * {
+        flex: 1 0 var(--jira-view-idvl-col-size);
+        min-width: 0;
+      }
+      display: flex;
+      flex: 1 0 calc(var(--jira-view-idvl-col-size) * 2);
+      min-width: 0;
+    }
+    &[role="separator"] {
+      display: none;
+    }
+    flex: 1 0 var(--jira-view-idvl-col-size);
+    margin: 0;
+    min-width: 0;
+  }
+  display: flex;
+  flex-wrap: wrap;
+}
+#jira-issue-header-actions {
+  position: absolute;
+  right: 15px;
+}
+div:has(
+    > div[data-testid="issue-view-layout-templates-views.ui.context.visible-hidden.ui.context-items"]
+  ) {
+  margin-top: 0;
+}

@@ -9,5 +9,5 @@
   {storageValues}
   title="Remove Nested Scrollbars"
 >
-  Removes nested scroll bar on the filters view
+  Removes the nested scroll bar on the filters view
 </Option>

@@ -21,6 +21,7 @@ function makeFeatureMap<T extends Record<string, Feature>>(
 const features = makeFeatureMap({
   condensedView: { cssFile: true, enabledByDefault: false },
   inputImprovements: { cssFile: true, enabledByDefault: true, jsFileIsolated: true },
+  issueDetailsVerticalLayout: { cssFile: true, enabledByDefault: false, jsFileIsolated: true },
   removeNestedScrollbars: { cssFile: true, enabledByDefault: true },
 });
 

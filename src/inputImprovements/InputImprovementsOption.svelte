@@ -11,7 +11,7 @@
 >
   Input (text fields, buttons, etc.) improvements:
   <ul>
-    <li>Log work time spent field auto completion</li>
+    <li>Log work time spent field auto completion (based on input history)</li>
     <li>Workflow drop down mouse cursor pointer</li>
   </ul>
 </Option>

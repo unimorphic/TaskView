@@ -21,7 +21,7 @@ After
 ### Input Improvements ###
 Input (text fields, buttons, etc.) improvements:
   <ul>
-    <li>Log work time spent field auto completion</li>
+    <li>Log work time spent field auto completion (based on input history)</li>
     <li>Workflow drop down mouse cursor pointer</li>
   </ul>
 
@@ -33,8 +33,19 @@ After
 
 ![inputImprovementsAfter.png](src/inputImprovements/images/after.png)
 
+### Issue Details Vertical Layout ###
+Combines the issue detail panels into one vertical layout
+
+Before
+
+![issueDetailsVerticalLayoutBefore.png](src/issueDetailsVerticalLayout/images/before.png)
+
+After
+
+![issueDetailsVerticalLayoutAfter.png](src/issueDetailsVerticalLayout/images/after.png)
+
 ### Remove Nested Scrollbars ###
-Removes nested scroll bar on the filters view
+Removes the nested scroll bar on the filters view
 
 Before
 

@@ -9,13 +9,14 @@
     setFeatureStorageValue,
     type FeatureKey,
   } from "../features";
+  import InputImprovementsOption from "../inputImprovements/InputImprovementsOption.svelte";
+  import IssueDetailsVerticalLayoutOption from "../issueDetailsVerticalLayout/IssueDetailsVerticalLayoutOption.svelte";
   import RemoveNestedScrollbarsOption from "../removeNestedScrollbars/RemoveNestedScrollbarsOption.svelte";
   import OpenOptionsReason from "./OpenOptionsReason";
   import CloseIcon from "./icons/CloseIcon.svelte";
   import ExpandIcon from "./icons/ExpandIcon.svelte";
   import InfoIcon from "./icons/InfoIcon.svelte";
   import WarningIcon from "./icons/WarningIcon.svelte";
-  import InputImprovementsOption from "../inputImprovements/InputImprovementsOption.svelte";
 
   let storageValues: { [key: string]: any } | null = null;
   let openReason: OpenOptionsReason | null = null;
@@ -100,6 +101,7 @@
   <Accordion multiple>
     <CondensedViewOption {storageValues} />
     <InputImprovementsOption {storageValues} />
+    <IssueDetailsVerticalLayoutOption {storageValues} />
     <RemoveNestedScrollbarsOption {storageValues} />
   </Accordion>
 {/if}

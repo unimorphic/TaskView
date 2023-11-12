@@ -54,6 +54,14 @@ const inputs = [
     input: "src/inputImprovements/inputImprovements.ts",
     outputDir: "inputImprovements/",
   },
+  {
+    input: "src/issueDetailsVerticalLayout/issueDetailsVerticalLayout.scss",
+    outputDir: "issueDetailsVerticalLayout/",
+  },
+  {
+    input: "src/issueDetailsVerticalLayout/issueDetailsVerticalLayout.ts",
+    outputDir: "issueDetailsVerticalLayout/",
+  },
   { input: "src/options/options.ts", outputDir: "options/" },
   {
     input: "src/removeNestedScrollbars/removeNestedScrollbars.scss",
