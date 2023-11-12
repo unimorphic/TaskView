@@ -1,0 +1,29 @@
+div[data-testid="issue-view-layout-templates-views.ui.context.visible-hidden.ui.context-items"]
+  details[open] {
+  & > div {
+    & > div {
+      margin-bottom: 0;
+    }
+    border: none;
+    padding: 0;
+  }
+  summary {
+    strong {
+      display: none;
+    }
+    div:has(> span > svg) {
+      min-width: 0;
+    }
+    svg {
+      height: 15px;
+      width: 15px;
+    }
+    height: auto;
+    padding: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  margin-bottom: 0;
+  position: relative;
+}

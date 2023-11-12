@@ -64,6 +64,10 @@ const inputs = [
   },
   { input: "src/options/options.ts", outputDir: "options/" },
   {
+    input: "src/removeIssueSectionHeaders/removeIssueSectionHeaders.scss",
+    outputDir: "removeIssueSectionHeaders/",
+  },
+  {
     input: "src/removeNestedScrollbars/removeNestedScrollbars.scss",
     outputDir: "removeNestedScrollbars/",
   },

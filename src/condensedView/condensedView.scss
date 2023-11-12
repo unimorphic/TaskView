@@ -14,8 +14,10 @@ body.adg3 {
   }
 }
 .details-layout .split-view .detail-panel .tools-container .issue-tools {
+  background: var(--ds-surface, #fff);
   bottom: 0;
   top: auto;
+  z-index: 99;
 }
 #issue-content #new-issue-body-container {
   margin-top: 0;
@@ -55,4 +57,16 @@ div:first-child:has(> span[data-testid="issue-pagination.pagination-text"]) {
   right: 15px;
   width: auto;
   z-index: 99;
+}
+div[data-testid="issue-view-layout-templates-views.ui.context.visible-hidden.ui.context-items"] {
+  div[data-testid="issue-view-layout-templates-item-list.ui.sortable-item-list.draggable-container"] {
+    & > div {
+      padding-bottom: 0;
+    }
+    margin-bottom: 0;
+  }
+  details
+    div[data-component-selector="jira-issue-field-heading-field-wrapper"] {
+    margin-bottom: 0;
+  }
 }

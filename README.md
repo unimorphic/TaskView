@@ -44,6 +44,17 @@ After
 
 ![issueDetailsVerticalLayoutAfter.png](src/issueDetailsVerticalLayout/images/after.png)
 
+### Remove Issue Section Headers ###
+Removes the issue section headers when expanded
+
+Before
+
+![removeIssueSectionHeadersBefore.png](src/removeIssueSectionHeaders/images/before.png)
+
+After
+
+![removeIssueSectionHeadersAfter.png](src/removeIssueSectionHeaders/images/after.png)
+
 ### Remove Nested Scrollbars ###
 Removes the nested scroll bar on the filters view
 

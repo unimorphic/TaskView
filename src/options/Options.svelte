@@ -11,6 +11,7 @@
   } from "../features";
   import InputImprovementsOption from "../inputImprovements/InputImprovementsOption.svelte";
   import IssueDetailsVerticalLayoutOption from "../issueDetailsVerticalLayout/IssueDetailsVerticalLayoutOption.svelte";
+  import RemoveIssueSectionHeadersOption from "../removeIssueSectionHeaders/RemoveIssueSectionHeadersOption.svelte";
   import RemoveNestedScrollbarsOption from "../removeNestedScrollbars/RemoveNestedScrollbarsOption.svelte";
   import OpenOptionsReason from "./OpenOptionsReason";
   import CloseIcon from "./icons/CloseIcon.svelte";
@@ -102,6 +103,7 @@
     <CondensedViewOption {storageValues} />
     <InputImprovementsOption {storageValues} />
     <IssueDetailsVerticalLayoutOption {storageValues} />
+    <RemoveIssueSectionHeadersOption {storageValues} />
     <RemoveNestedScrollbarsOption {storageValues} />
   </Accordion>
 {/if}
