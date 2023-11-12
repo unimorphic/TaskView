@@ -10,7 +10,7 @@
   "background": {
     "service_worker": "background.js"
   },
-  "description": "Improves Jira views to make issue management easier",
+  "description": "Improves Jira Cloud (*.atlassian.net) views to make issue management easier",
   "homepage_url": "https://bitbucket.org/unimorphic/jiraview",
   "host_permissions": ["https://*.atlassian.net/"],
   "icons": {
