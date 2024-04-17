@@ -35,6 +35,7 @@ form.navigator-search {
   --ds-space-200: 5px;
   --ds-space-300: 10px;
   --ds-space-400: 15px;
+  --ds-space-negative-200: 0;
   div[data-component-selector="jira.issue-view.issue-details.full-size-mode-column"] {
     padding-top: 5px;
   }
@@ -51,8 +52,12 @@ div[data-component-selector="jira-issue-view-common-component-resize-handle"] {
   padding-left: 15px;
 }
 div:first-child:has(> span[data-testid="issue-pagination.pagination-text"]) {
+  & > div:last-child {
+    margin-right: 0;
+  }
   background: var(--ds-surface-overlay, #fff);
   bottom: 0;
+  padding-bottom: 0;
   position: absolute;
   right: 15px;
   width: auto;
@@ -89,4 +94,14 @@ button[data-testid="issue-navigator.common.ui.feedback.feedback-button"] {
   }
   align-items: center;
   height: auto;
+}
+div[data-testid^="issue.views.field.user"] form > div > div > div {
+  height: auto;
+}
+div[data-testid="issue.views.issue-details.issue-layout.right-most-column"] {
+  padding-left: 0;
+  padding-right: 5px;
+}
+div[data-testid="issue.views.issue-details.issue-layout.left-most-column"] {
+  padding-left: 10px;
 }
