@@ -33,9 +33,12 @@ form.navigator-search {
 }
 #ak-main-content {
   --ds-space-200: 5px;
-  --ds-space-300: 10px;
   --ds-space-400: 15px;
   --ds-space-negative-200: 0;
+
+  & > div:first-child > div:first-child {
+    --ds-space-300: 10px;
+  }
   div[data-component-selector="jira.issue-view.issue-details.full-size-mode-column"] {
     padding-top: 5px;
   }
