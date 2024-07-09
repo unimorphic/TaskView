@@ -108,3 +108,13 @@ div[data-testid="issue.views.issue-details.issue-layout.right-most-column"] {
 div[data-testid="issue.views.issue-details.issue-layout.left-most-column"] {
   padding-left: 10px;
 }
+button[data-testid="ContextualNavigation-resize-button"] {
+  --ds-space-negative-100: -8px;
+  --ds-space-negative-150: -8px;
+  --ds-space-negative-300: -8px;
+}
+div[data-testid="business-app-wrapper.ui.app-wrapper.sidebar-layout.sidebar-layout-wrapper"] {
+  --ds-space-200: 1rem;
+  --ds-space-300: 1.5rem;
+  --ds-space-negative-300: -0.5rem;
+}
