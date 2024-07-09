@@ -19,9 +19,9 @@
     "48": "/logos/logo48.png",
     "128": "/logos/logo128.png"
   },
-  "manifest_version": 4,
+  "manifest_version": 3,
   "name": "Jira View",
   "options_page": "options/options.html",
   "permissions": ["scripting", "storage", "webNavigation"],
-  "version": "0.4"
+  "version": "0.5"
 }
