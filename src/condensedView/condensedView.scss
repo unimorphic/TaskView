@@ -127,6 +127,6 @@ div[data-testid="business-app-wrapper.ui.app-wrapper.sidebar-layout.sidebar-layo
   --ds-space-300: 1.5rem;
   --ds-space-negative-300: -0.5rem;
 }
-div[data-testid="issue.activity.comment"] > div:last-child {
+div[data-testid="issue.activity.comment"] > div:nth-child(2) {
   display: none;
 }
