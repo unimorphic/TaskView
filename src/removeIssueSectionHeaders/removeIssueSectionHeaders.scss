@@ -8,7 +8,7 @@ div[data-testid="issue-view-layout-templates-views.ui.context.visible-hidden.ui.
     padding: 0;
   }
   summary {
-    strong {
+    h2 {
       display: none;
     }
     div:has(> span > svg) {
