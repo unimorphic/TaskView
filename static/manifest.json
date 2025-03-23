@@ -23,5 +23,5 @@
   "name": "Jira View",
   "options_page": "options/options.html",
   "permissions": ["scripting", "storage", "webNavigation"],
-  "version": "1.0"
+  "version": "1.1"
 }
