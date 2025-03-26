@@ -31,7 +31,8 @@ body.with-individual-scrolling-enabled
 form.navigator-search {
   margin-top: 0;
 }
-main, div[data-testid="page-layout.main"] {
+#jira main,
+#jira div[data-testid="page-layout.main"] {
   --ds-space-200: 5px;
   --ds-space-300: 10px;
   --ds-space-400: 15px;
@@ -139,7 +140,8 @@ div[data-testid="issue.views.issue-details.issue-layout.footnote"] {
 div[data-testid="jql-builder-basic.common.ui.picker-trigger.dropdown-operator.dropdown-operator-select--control"] {
   --ds-space-300: 1.5rem;
 }
-div[data-testid="issue-navigator.ui.issue-results.detail-view.card-container.styled-container"] + div {
+div[data-testid="issue-navigator.ui.issue-results.detail-view.card-container.styled-container"]
+  + div {
   margin-right: 0;
 }
 div[data-testid="platform-board-kit.ui.board.scroll.board-scroll"] > section {
@@ -150,4 +152,13 @@ div[data-testid="issue-view-layout-templates-item-list.ui.sortable-item-list.dro
 }
 #ak-project-view-navigation > div {
   min-height: 0;
+}
+div[data-testid="issue.issue-view.views.common.child-issues-panel.issues-container"],
+div[data-testid="issue.views.issue-base.content.issue-links.group-container"] {
+  ul > div {
+    height: auto;
+  }
+}
+div[data-testid="smart-links-container"] {
+  --ds-space-200: 1rem;
 }
