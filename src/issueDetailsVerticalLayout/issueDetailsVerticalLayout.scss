@@ -1,15 +1,3 @@
-:root {
-  @media (max-width: 1023.5px) {
-    --jira-view-idvl-col-size: 50%;
-  }
-  --jira-view-idvl-col-size: 33%;
-}
-#ak-main-content {
-  @media (max-width: 721px) {
-    --jira-view-idvl-col-size: 50%;
-  }
-  --jira-view-idvl-col-size: 33%;
-}
 div[data-testid="issue.views.issue-details.issue-layout.container-left"] {
   & ~ div[data-testid="issue.views.issue-details.issue-layout.container-right"],
   & ~ div[data-testid="flex-resizer.ui.handle.resizer"] {
@@ -44,9 +32,4 @@ div[data-component-selector="jira-issue-view-layout-templates-pinned-fields-bann
 #jira-issue-header-actions {
   position: absolute;
   right: 15px;
-}
-div:has(
-    > div[data-testid="issue-view-layout-templates-views.ui.context.visible-hidden.ui.context-items"]
-  ) {
-  margin-top: 0;
 }

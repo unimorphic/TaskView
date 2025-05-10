@@ -6,13 +6,14 @@ function moveFields(): void {
     "div[data-testid='issue.views.issue-details.issue-layout.left-most-column']"
   );
   if (rightColumn && leftColumn && !leftColumn.contains(rightColumn)) {
-    const attachButton = leftColumn.querySelector(
-      "span[data-testid='issue.issue-view.views.issue-base.foundation.quick-add.quick-add-item.add-attachment']"
+    const addButton = leftColumn.querySelector(
+      "button[data-testid='issue-view-foundation.quick-add.quick-add-items-compact.add-button-dropdown--trigger']"
     );
-    if (attachButton) {
+    if (addButton) {
       leftColumn.insertBefore(
         rightColumn,
-        attachButton.parentElement!.parentElement!.nextSibling
+        addButton.parentElement!.parentElement!.parentElement!.parentElement!
+          .parentElement!.nextSibling
       );
     }
   }
