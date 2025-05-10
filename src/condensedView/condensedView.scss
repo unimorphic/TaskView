@@ -166,6 +166,7 @@ div:has(> label > input[type="checkbox"]) {
   --ds-space-200: 1rem;
   --ds-space-400: 2rem;
 }
-div[data-testid="software-backlog.card-list.card.card-contents.card-container"] {
+div[data-testid="software-backlog.card-list.card.card-contents.card-container"],
+div[data-smart-element="LinkIcon"] {
   --ds-space-300: 1.5rem;
 }
