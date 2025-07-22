@@ -1,12 +1,12 @@
 <script lang="ts">
   import Option from "../options/Option.svelte";
 
-  export let storageValues: { [key: string]: any };
+  const props: { storageValues: { [key: string]: any } } = $props();
 </script>
 
 <Option
   feature="issueDetailsVerticalLayout"
-  {storageValues}
+  storageValues={props.storageValues}
   title="Issue Details Vertical Layout"
 >
   Combines the issue detail panels into one vertical layout

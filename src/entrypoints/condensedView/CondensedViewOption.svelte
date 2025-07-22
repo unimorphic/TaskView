@@ -1,12 +1,12 @@
 <script lang="ts">
   import Option from "../options/Option.svelte";
 
-  export let storageValues: { [key: string]: any };
+  const props: { storageValues: { [key: string]: any } } = $props();
 </script>
 
 <Option
   feature="condensedView"
-  {storageValues}
+  storageValues={props.storageValues}
   title="Condensed View"
 >
   Moves page elements closer together to save space

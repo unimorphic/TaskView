@@ -8,7 +8,7 @@
     getFeatureStorageValue,
     setFeatureStorageValue,
     type FeatureKey,
-  } from "../features";
+  } from "../../features";
   import InputImprovementsOption from "../inputImprovements/InputImprovementsOption.svelte";
   import IssueDetailsVerticalLayoutOption from "../issueDetailsVerticalLayout/IssueDetailsVerticalLayoutOption.svelte";
   import RemoveIssueSectionHeadersOption from "../removeIssueSectionHeaders/RemoveIssueSectionHeadersOption.svelte";
@@ -19,14 +19,14 @@
   import InfoIcon from "./icons/InfoIcon.svelte";
   import WarningIcon from "./icons/WarningIcon.svelte";
 
-  let storageValues: { [key: string]: any } | null = null;
-  let openReason: OpenOptionsReason | null = null;
+  let storageValues: { [key: string]: any } | null = $state(null);
+  let openReason: OpenOptionsReason | null = $state(null);
 
-  chrome.storage.local.get(Object.keys(features), (values) => {
+  browser.storage.local.get(Object.keys(features), (values) => {
     storageValues = values;
   });
 
-  chrome.runtime.sendMessage({}, (response: OpenOptionsReason) => {
+  browser.runtime.sendMessage({}, (response: OpenOptionsReason) => {
     openReason = response;
   });
 
@@ -43,7 +43,7 @@
   }
 
   async function toggleExpandCollapseAll(expand: boolean): Promise<void> {
-    const values = await chrome.storage.local.get(Object.keys(features));
+    const values = await browser.storage.local.get(Object.keys(features));
 
     for (const feature of Object.keys(features) as FeatureKey[]) {
       const value = getFeatureStorageValue(feature, values);
@@ -51,7 +51,7 @@
       await setFeatureStorageValue(feature, value);
     }
 
-    storageValues = await chrome.storage.local.get(Object.keys(features));
+    storageValues = await browser.storage.local.get(Object.keys(features));
   }
 </script>
 
@@ -59,24 +59,28 @@
 
 <Banner
   class="settings-banner"
-  on:SMUIBanner:closed={onCloseBanner}
+  onSMUIBannerClosed={onCloseBanner}
   open={openReason !== null}
 >
-  <Label slot="label">
-    <WarningIcon />
-    <div>
-      {#if openReason === OpenOptionsReason.install}
-        Install successful, enable/disable the below options as desired. This
-        page can be opened again by clicking the extension button in the
-        extensions toolbar menu.
-      {:else if openReason === OpenOptionsReason.update}
-        New options have been added, enable/disable them below
-      {/if}
-    </div>
-  </Label>
-  <IconButton on:click={onCloseBanner} slot="actions">
-    <Icon><CloseIcon /></Icon>
-  </IconButton>
+  {#snippet label()}
+    <Label>
+      <WarningIcon />
+      <div>
+        {#if openReason === OpenOptionsReason.install}
+          Install successful, enable/disable the below options as desired. This
+          page can be opened again by clicking the extension button in the
+          extensions toolbar menu.
+        {:else if openReason === OpenOptionsReason.update}
+          New options have been added, enable/disable them below
+        {/if}
+      </div>
+    </Label>
+  {/snippet}
+  {#snippet actions()}
+    <IconButton onclick={onCloseBanner}>
+      <Icon><CloseIcon /></Icon>
+    </IconButton>
+  {/snippet}
 </Banner>
 
 <div class="toolbar">
@@ -85,10 +89,10 @@
     Any open Jira pages must be reloaded after changing any of the below options
   </div>
   <div>
-    <IconButton on:click={onClickCollapseAll} title="Collapse All">
+    <IconButton onclick={onClickCollapseAll} title="Collapse All">
       <Icon><ExpandIcon /></Icon>
     </IconButton>
-    <IconButton on:click={onClickExpandAll} title="Expand All">
+    <IconButton onclick={onClickExpandAll} title="Expand All">
       <Icon><ExpandIcon rotate /></Icon>
     </IconButton>
   </div>
@@ -108,7 +112,7 @@
   </Accordion>
 {/if}
 
-<style type="text/scss">
+<style lang="scss">
   :global(.settings-banner) {
     margin-bottom: 32px;
   }
@@ -116,10 +120,11 @@
     align-items: center;
     display: flex;
     font-size: 0.8em;
-  }
-  .info > :global(svg) {
-    display: block;
-    margin-right: 5px;
+
+    & > :global(svg) {
+      display: block;
+      margin-right: 5px;
+    }
   }
   .toolbar {
     align-items: center;

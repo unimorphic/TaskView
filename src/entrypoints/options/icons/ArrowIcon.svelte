@@ -1,5 +1,5 @@
 <script lang="ts">
-  export let rotate = false;
+  const { rotate = false }: { rotate?: boolean } = $props();
 </script>
 
 <svg

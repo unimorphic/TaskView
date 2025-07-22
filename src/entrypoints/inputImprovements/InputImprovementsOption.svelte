@@ -1,12 +1,12 @@
 <script lang="ts">
   import Option from "../options/Option.svelte";
 
-  export let storageValues: { [key: string]: any };
+  const props: { storageValues: { [key: string]: any } } = $props();
 </script>
 
 <Option
   feature="inputImprovements"
-  {storageValues}
+  storageValues={props.storageValues}
   title="Input Improvements"
 >
   Input (text fields, buttons, etc.) improvements:

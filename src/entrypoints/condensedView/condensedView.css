@@ -47,10 +47,10 @@ form.navigator-search {
     padding-top: 5px;
   }
   &:not(
-      :has(
-          div[data-testid="issue-navigator.ui.issue-results.detail-view.card-container.styled-container"]
-        )
-    ) {
+    :has(
+      div[data-testid="issue-navigator.ui.issue-results.detail-view.card-container.styled-container"]
+    )
+  ) {
     div[data-testid="issue.views.issue-details.issue-layout.left-most-column"] {
       padding-left: 15px;
     }
@@ -98,8 +98,8 @@ button[data-testid="ContextualNavigation-grab-area"] {
   width: 14px;
 }
 div:has(
-    > div[data-testid="issue-navigator.ui.issue-results.detail-view.card-container.paginator"]
-  ) {
+  > div[data-testid="issue-navigator.ui.issue-results.detail-view.card-container.paginator"]
+) {
   padding-bottom: 0;
   padding-top: 0;
 }
