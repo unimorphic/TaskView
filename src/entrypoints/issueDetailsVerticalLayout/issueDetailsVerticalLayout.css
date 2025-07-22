@@ -8,23 +8,9 @@ div[data-testid="issue.views.issue-details.issue-layout.container-left"]
   div[data-testid="issue.views.issue-details.issue-layout.right-most-column"] {
   padding: 0;
 }
-div[data-component-selector="jira-issue-view-layout-templates-pinned-fields-banner-with-grouping-pinned-field-highlight-wrapper"] {
+div[data-testid="issue-view-layout-templates-views.ui.context.visible-hidden.ui.context-group.details-group"] {
   & > * {
-    &:has(> :last-child:nth-child(2)) {
-      & > * {
-        flex: 1 0 var(--jira-view-idvl-col-size);
-        min-width: 0;
-      }
-      display: flex;
-      flex: 1 0 calc(var(--jira-view-idvl-col-size) * 2);
-      min-width: 0;
-    }
-    &[role="separator"] {
-      display: none;
-    }
     flex: 1 0 var(--jira-view-idvl-col-size);
-    margin: 0;
-    min-width: 0;
   }
   display: flex;
   flex-wrap: wrap;
