@@ -63,17 +63,11 @@ After
 
 ![removeIssueSectionHeadersAfter.png](src/entrypoints/removeIssueSectionHeaders/images/after.png)
 
-### Remove Nested Scrollbars
+## FAQ
 
-Removes the nested scroll bar on the filters view
+What happened to "Remove Nested Scrollbars"?
 
-Before
-
-![removeNestedScrollbarsBefore.png](src/entrypoints/removeNestedScrollbars/images/before.png)
-
-After
-
-![removeNestedScrollbarsAfter.png](src/entrypoints/removeNestedScrollbars/images/after.png)
+This is now the default behavior of Jira, so it's no longer required
 
 ## Build from Source
 

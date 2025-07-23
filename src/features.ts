@@ -23,7 +23,6 @@ const features = makeFeatureMap({
   inputImprovements: { cssFile: true, enabledByDefault: true, jsFileIsolated: true },
   issueDetailsVerticalLayout: { cssFile: true, enabledByDefault: false, jsFileIsolated: true },
   removeIssueSectionHeaders: { cssFile: true, enabledByDefault: false },
-  removeNestedScrollbars: { cssFile: true, enabledByDefault: true },
 });
 
 export type FeatureKey = keyof typeof features;
