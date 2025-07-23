@@ -30,7 +30,7 @@ export default defineConfig({
     },
     name: "Jira View",
     permissions: ["scripting", "storage", "webNavigation"],
-    version: "1.4",
+    version: "1.5",
   },
   modules: ["@wxt-dev/module-svelte"],
   outDir: "dist",
