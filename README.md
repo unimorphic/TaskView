@@ -6,6 +6,10 @@ Browser extension which improves Jira Cloud (\*.atlassian.net) views to make iss
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/jira-view/oliijlgdcpjhijmpofhegjncdfpopmbb)
 
+[Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/jira-view/gafcdelkplflgpcjkpfbfchhdfjaiimo)
+
+[Firefox Add-ons](https://addons.mozilla.org/en-CA/firefox/addon/jira-view/)
+
 ## Features
 
 All of the below features can be enabled/disabled via the extension's options page
