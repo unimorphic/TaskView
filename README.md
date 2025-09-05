@@ -1,4 +1,4 @@
-# Jira View
+# Task View
 
 Browser extension which improves Jira Cloud (\*.atlassian.net) views to make issue management easier
 
@@ -81,7 +81,7 @@ This is now the default behavior of Jira, so it's no longer required
 
 ## Feedback
 
-[Submit](https://bitbucket.org/unimorphic/jiraview/issues/new) bug reports and other feedback in the [issues](https://bitbucket.org/unimorphic/jiraview/issues?status=new&status=open) section
+[Submit](https://bitbucket.org/unimorphic/taskview/issues/new) bug reports and other feedback in the [issues](https://bitbucket.org/unimorphic/taskview/issues?status=new&status=open) section
 
 ## License
 

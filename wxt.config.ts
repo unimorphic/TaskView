@@ -20,7 +20,7 @@ export default defineConfig({
     },
     description:
       "Improves Jira Cloud (*.atlassian.net) views to make issue management easier",
-    homepage_url: "https://bitbucket.org/unimorphic/jiraview",
+    homepage_url: "https://bitbucket.org/unimorphic/taskview",
     host_permissions: ["https://*.atlassian.net/"],
     icons: {
       "16": "/logos/logo16.png",
@@ -28,9 +28,9 @@ export default defineConfig({
       "48": "/logos/logo48.png",
       "128": "/logos/logo128.png",
     },
-    name: "Jira View",
+    name: "Task View",
     permissions: ["scripting", "storage", "webNavigation"],
-    version: "1.5",
+    version: "1.6",
   },
   modules: ["@wxt-dev/module-svelte"],
   outDir: "dist",

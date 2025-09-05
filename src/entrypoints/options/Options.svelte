@@ -54,7 +54,7 @@
   }
 </script>
 
-<h1>Jira View Options</h1>
+<h1>Task View Options</h1>
 
 <Banner
   class="settings-banner"
