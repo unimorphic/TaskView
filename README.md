@@ -4,11 +4,11 @@ Browser extension which improves Jira Cloud (\*.atlassian.net) views to make iss
 
 ## Install
 
-[Chrome Web Store](https://chromewebstore.google.com/detail/jira-view/oliijlgdcpjhijmpofhegjncdfpopmbb)
+[Chrome Web Store](https://chromewebstore.google.com/detail/task-view/oliijlgdcpjhijmpofhegjncdfpopmbb)
 
-[Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/jira-view/gafcdelkplflgpcjkpfbfchhdfjaiimo)
+[Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/task-view/gafcdelkplflgpcjkpfbfchhdfjaiimo)
 
-[Firefox Add-ons](https://addons.mozilla.org/en-CA/firefox/addon/jira-view/)
+[Firefox Add-ons](https://addons.mozilla.org/en-CA/firefox/addon/task-view/)
 
 ## Features
 
