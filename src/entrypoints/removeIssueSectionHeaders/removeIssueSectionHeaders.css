@@ -1,5 +1,5 @@
 div[data-testid^="issue-view-layout-templates-views.ui.context.visible-hidden.ui"]
-  details[open] {
+  div[open] {
   & > div {
     & > div {
       margin-bottom: 0;
@@ -7,14 +7,11 @@ div[data-testid^="issue-view-layout-templates-views.ui.context.visible-hidden.ui
     border: none;
     padding: 0;
   }
-  summary {
+  section {
     h2 {
       display: none;
     }
-    div:has(> span > svg) {
-      min-width: 0;
-    }
-    div:has(> button) {
+    div:has(> div > div > span[role="img"]) {
       padding: 0;
     }
     svg {
