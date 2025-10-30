@@ -81,7 +81,7 @@ This is now the default behavior of Jira, so it's no longer required
 
 ## Feedback
 
-[Submit](https://bitbucket.org/unimorphic/taskview/issues/new) bug reports and other feedback in the [issues](https://bitbucket.org/unimorphic/taskview/issues?status=new&status=open) section
+[Submit](https://github.com/unimorphic/TaskView/issues/new) bug reports and other feedback in the [issues](https://github.com/unimorphic/TaskView/issues) section
 
 ## License
 

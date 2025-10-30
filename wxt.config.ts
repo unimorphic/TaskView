@@ -20,7 +20,7 @@ export default defineConfig({
     },
     description:
       "Improves Jira Cloud (*.atlassian.net) views to make issue management easier",
-    homepage_url: "https://bitbucket.org/unimorphic/taskview",
+    homepage_url: "https://github.com/unimorphic/TaskView",
     host_permissions: ["https://*.atlassian.net/"],
     icons: {
       "16": "/logos/logo16.png",
