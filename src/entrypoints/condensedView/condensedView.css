@@ -38,6 +38,7 @@ form.navigator-search {
   --ds-space-400: 15px;
   --ds-space-500: 20px;
   --ds-space-negative-200: 0;
+  --ds-space-negative-300: -10px;
 
   svg {
     --ds-space-200: 1rem;
