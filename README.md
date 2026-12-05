@@ -75,9 +75,9 @@ This is now the default behavior of Jira, so it's no longer required
 
 ## Build from Source
 
-- Requirements: Node >= 22.12.0 and npm >= 10.9.0
-- Run "npm install"
-- Run "npm run zip" for Chrome/Edge or "npm run zip:firefox" for Firefox
+- Requirements: Node >= 26.13.0 and pnpm >= 11.28.0
+- Run "pnpm install"
+- Run "pnpm run zip" for Chrome/Edge or "pnpm run zip:firefox" for Firefox
 
 ## Feedback
 

@@ -14,18 +14,19 @@
     "zip": "wxt zip"
   },
   "devDependencies": {
-    "@smui-extra/accordion": "8.0.3",
-    "@smui/banner": "8.0.3",
-    "@smui/circular-progress": "8.0.3",
-    "@smui/form-field": "8.0.3",
-    "@smui/icon-button": "8.0.3",
-    "@smui/switch": "8.0.3",
+    "@smui-extra/accordion": "9.0.6",
+    "@smui/banner": "9.0.6",
+    "@smui/circular-progress": "9.0.6",
+    "@smui/form-field": "9.0.6",
+    "@smui/icon-button": "9.0.6",
+    "@smui/switch": "9.0.6",
+    "@types/node": "26.6.11",
     "@wxt-dev/module-svelte": "2.0.5",
-    "glob": "13.0.6",
-    "prettier": "3.8.1",
-    "smui-theme": "8.0.3",
-    "svelte": "5.55.0",
-    "typescript": "6.0.2",
-    "wxt": "0.20.20"
+    "glob": "15.0.0",
+    "prettier": "3.10.2",
+    "smui-theme": "9.0.6",
+    "svelte": "5.60.2",
+    "typescript": "7.0.2",
+    "wxt": "0.21.5"
   }
 }

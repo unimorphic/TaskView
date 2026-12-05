@@ -18,6 +18,15 @@ export default defineConfig({
         "128": "/logos/logo128.png",
       },
     },
+    browser_specific_settings: {
+      gecko: {
+        data_collection_permissions: {
+          required: ["none"],
+        },
+        id: "{73f4bfcd-9009-4c9b-a64a-6b83ade48db6}",
+        strict_min_version: "142.0",
+      },
+    },
     description:
       "Improves Jira Cloud (*.atlassian.net) views to make issue management easier",
     homepage_url: "https://github.com/unimorphic/TaskView",
