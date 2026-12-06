@@ -1,29 +1,25 @@
-div[data-testid^="issue-view-layout-templates-views.ui.context.visible-hidden.ui"]
-  div[open] {
-  & > div {
-    & > div {
-      margin-bottom: 0;
-    }
-    border: none;
-    padding: 0;
-  }
-  section {
-    h2 {
-      display: none;
-    }
-    div:has(> div > div > span[role="img"]) {
+div[data-testid="work-item-layout.sidebar-section"] {
+  div[data-testid$="-section-wrapper"]:has(*[aria-expanded="true"]),
+  div[data-vc="issue-view-context-group-development-context-panel-inner"]
+    > section:has(*[aria-expanded="true"]) {
+    & > *:first-child {
+      & * {
+        margin-inline-end: 0;
+        opacity: 1;
+      }
+      & button > div > span:first-child,
+      & h2 {
+        display: none;
+      }
+
+      height: auto;
       padding: 0;
+      position: absolute;
+      right: 6px;
+      top: 0;
+      width: auto;
     }
-    svg {
-      height: 15px;
-      width: 15px;
-    }
-    height: auto;
-    padding: 0;
-    position: absolute;
-    right: 0;
-    top: 0 !important;
+
+    padding-top: var(--ds-space-150, 9pt);
   }
-  margin-bottom: 0;
-  position: relative;
 }

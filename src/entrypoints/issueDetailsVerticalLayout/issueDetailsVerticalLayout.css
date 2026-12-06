@@ -1,21 +1,13 @@
-div[data-testid="issue.views.issue-details.issue-layout.container-left"] {
-  & ~ div[data-testid="issue.views.issue-details.issue-layout.container-right"],
-  & ~ div[data-testid="flex-resizer.ui.handle.resizer"] {
-    display: none;
-  }
-}
-div[data-testid="issue.views.issue-details.issue-layout.container-left"]
-  div[data-testid="issue.views.issue-details.issue-layout.right-most-column"] {
-  padding: 0;
-}
-div[data-testid="issue-view-layout-templates-views.ui.context.visible-hidden.ui.context-group.details-group"] {
+div[data-testid="work-item-layout.columns"] {
   & > * {
-    flex: 1 0 var(--jira-view-idvl-col-size);
+    flex: 0;
+    overflow: visible;
   }
-  display: flex;
-  flex-wrap: wrap;
+
+  flex-direction: column;
+  overflow: auto;
 }
-#jira-issue-header-actions {
-  position: absolute;
-  right: 15px;
+
+div[data-testid="work-item-layout.sidebar-section"] > div {
+  padding-left: var(--ds-space-300, 24px);
 }

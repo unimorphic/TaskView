@@ -39,7 +39,7 @@ export default defineConfig({
     },
     name: "Task View",
     permissions: ["scripting", "storage", "webNavigation"],
-    version: "1.8",
+    version: "2.0",
   },
   modules: ["@wxt-dev/module-svelte"],
   outDir: "dist",

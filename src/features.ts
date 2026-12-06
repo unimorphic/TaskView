@@ -13,15 +13,19 @@ export interface FeatureStorageValue<T> {
 }
 
 function makeFeatureMap<T extends Record<string, Feature>>(
-  map: T
+  map: T,
 ): { [index in keyof T]: Feature } {
   return map;
 }
 
 const features = makeFeatureMap({
   condensedView: { cssFile: true, enabledByDefault: false },
-  inputImprovements: { cssFile: true, enabledByDefault: true, jsFileIsolated: true },
-  issueDetailsVerticalLayout: { cssFile: true, enabledByDefault: false, jsFileIsolated: true },
+  inputImprovements: {
+    cssFile: true,
+    enabledByDefault: true,
+    jsFileIsolated: true,
+  },
+  issueDetailsVerticalLayout: { cssFile: true, enabledByDefault: false },
   removeIssueSectionHeaders: { cssFile: true, enabledByDefault: false },
 });
 
@@ -29,7 +33,7 @@ export type FeatureKey = keyof typeof features;
 
 export function getFeatureStorageValue<T>(
   feature: FeatureKey,
-  storageValues: { [key: string]: any }
+  storageValues: { [key: string]: any },
 ): FeatureStorageValue<T> {
   return !storageValues[feature]
     ? {
@@ -41,7 +45,7 @@ export function getFeatureStorageValue<T>(
 }
 
 export async function getFeatureValueFromStorage<T>(
-  feature: FeatureKey
+  feature: FeatureKey,
 ): Promise<FeatureStorageValue<T>> {
   const storageValues = await browser.storage.local.get([feature]);
   return getFeatureStorageValue(feature, storageValues);
@@ -49,7 +53,7 @@ export async function getFeatureValueFromStorage<T>(
 
 export function setFeatureStorageValue<T>(
   feature: FeatureKey,
-  value: FeatureStorageValue<T>
+  value: FeatureStorageValue<T>,
 ): Promise<void> {
   const cleanValue = JSON.parse(JSON.stringify(value)); // Remove Svelte proxy magic
 
